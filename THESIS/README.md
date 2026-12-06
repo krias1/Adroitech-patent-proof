@@ -341,3 +341,7 @@ The evidence sweep should progressively:
 - preserve limitations and counterexamples;
 - connect scholarly/prior-art research without turning the thesis into product marketing;
 - prepare a future public-safe manuscript from this living evidence-backed source.
+
+## December 6, 2026 — Founder continuity case study
+
+[The Adroitech Renaissance](2026-12-06_ADROITECH_RENAISSANCE.md) records a founder-reported transition to stable working conditions after sustained device and workspace disruption. It provides qualitative context for sovereign continuity, real-life concurrency and device replacement evaluation. Future deployment receipts and measured recovery tests should distinguish observed outcomes from intended architecture. This is post-filing research context, not P1 conception evidence.
