@@ -10,3 +10,12 @@ The founder reports completing the OHWebsites Website Printer on December 12 and
 - Website URLs, implementation commits, deployment receipts and independent endpoint verification: pending attachment.
 
 This entry preserves the founder's chronology and conceptual context. It does not substitute for implementation evidence or establish patentability. Personalization data remains in the private canonical record. Keep the milestone open for subsequent evidence.
+
+## December 13 — Production URL evidence supplied by founder
+
+The founder identified the first two websites printed December 12:
+
+1. [A Home for Veterans](https://ohwebsites.com/a-home-for-veterans/)
+2. [Dee's Super Cleaning Service](https://ohwebsites.com/dee-s-super-cleaning-service/)
+
+Both URLs were supplied directly by the founder on December 13. External retrieval was unsuccessful in this session; live content, deployment receipts and implementation SHAs remain to be independently checked. Preserve these URLs as the first two founder-identified production outputs.
