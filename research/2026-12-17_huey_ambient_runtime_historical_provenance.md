@@ -60,3 +60,28 @@ Canonical upstream recursive tree enumeration returned 6915 entries, untruncated
 July recovery report records 1935 archive sources scanned, 709 unique sanitized snippets and 83 Huey-specific snippets across 70 source paths. It reconstructs distinct interactive, identity, background heartbeat, voice, remote-command and edge-input layers. Recovered candidate snippet SHA-256 identifiers reported by that document: heartbeat service 765337e8f13527f30cdf242831da0f06f37328c26d5cf406ac59ba8c7f217e07; voice interface 8d8ab285ab5f53e4813aa4db9502443ef5a3a2bbcee5562ea35dd3740432d8f6; edge input 64bddfa16a6a7110c0bd47044fd85f71887193fea6bca55ae711947a67ae6dfa. These hashes are source-reported, not independently recomputed in this pass. The recovery report distinguishes proposed code, operator-confirmed facts and terminal evidence; final physical deployment remains unverified. Some heartbeat code is Watchdog-specific and must not be misclassified as proof of personal ambient sensing by itself.
 
 August 25 design explicitly separates operator, trusted friend, customer and guest roles, isolated session context, authorized persistence and private memory boundaries. This supports pre-December identity-dependent context and privacy architecture, not proof of all December sensory gateways or individualized conversational style. No change to frozen P1. Kinect, original world-slice terminology, independent hashes, origin history and database ingestion remain open.
+
+## Fifth pass — temporal anchor reconstruction, April 14 development cluster
+
+Method: Temporal Anchor Recall v1.0, skills commit 4e39788dd9b1462647837c05dced452039159ca4. Examined six source conversations by neighboring source-added times rather than requiring specific keywords. Metadata timestamps are archive ingestion coordinates, not exact conversation event times.
+
+| Source title | Source-added UTC | HTML blob SHA-1 | Metadata blob SHA-1 |
+|---|---|---|---|
+| Fixing Chat Memory Loss | 2026-04-14T18:40:05.023158Z | ece43c3b2f1b88bcc6982de1f6c50a11a3574e7f | c4ca36957293804c10fc27ddd25ce552ffa5842f |
+| Pico W Solo Project Ideas | 2026-04-14T18:43:20.884066Z | 63d744dbbbe22fe942b5216590ca68b6552cd9d1 | 6350168d9a973c9445e97331026862d9f0e74e03 |
+| Device-Specific AI Interaction Protocols | 2026-04-14T18:43:33.837916Z | bc9828938f01a234a43c6466126f45a13b20386f | dd6e7e67cdf0460088fdabc1f4d03f45dff518c4 |
+| Local AI Agent Project Ideas | 2026-04-14T18:44:31.344002Z | 1a56dea89ae53e6dd5514636425c9b7f6eed7d65 | 990c908ed62f948fa643f5147aca3aaeb0aed98c |
+| Portable AI Agent and LLM Storage | 2026-04-14T18:45:07.095660Z | b61921732bb9a7582255711536b479a8ebe7521f | c5451e59fc74436927bac4616b61c0014cf75aac |
+| Agent Running Status Check | 2026-04-14T18:46:33.041257Z | f80b553e320157645177387679e86529ea56ac2e | b0620881b3cd3c38b326bf750a890369122da375 |
+
+### Operator-originated concept atoms (candidate database ingestion)
+- Shared continuity repository: link prior conversations and distributed-network knowledge into a common persistent source (Fixing Chat Memory Loss).
+- Autonomous identity and background duties: operator asks for a Pi agent with its own identity text and continuous background tasks (Pico W Solo Project Ideas).
+- Device-conditioned communication: operator requests device detection before response; mobile explanations omit code readout while desktop supports code review (Device-Specific AI Interaction Protocols; Local AI Agent Project Ideas).
+- Asynchronous brainstorm capture and handoff: operator directs ongoing idea capture, structured priority list and JSON transfer to local agent for later implementation; references task completion time and status tracking (Local AI Agent Project Ideas).
+- Distributed inference and delegation: operator proposes smaller networked models accepting tasks from primary agent; distinct named wake words select agents/models (Local AI Agent Project Ideas).
+- Multimodal environmental input: operator asks about intelligent CCTV stream analysis and integration of air/noise sensors and repurposed camera devices (Local AI Agent Project Ideas).
+- Portable model and runtime deployment: operator proposes removable model libraries and complete agent installation bundle for migration and other users (Portable AI Agent and LLM Storage).
+- Direct host execution: operator explicitly distinguishes local action-capable agent from browser-only conversation and requests direct computer control (Agent Running Status Check). Archived installation errors establish experimentation, not successful completion.
+
+These are public-safe paraphrases of direct operator statements, not claims of novelty or completed deployment. Earlier source dates and later formalization must remain separate. Coverage: six HTML sources reviewed via extracted operator turns; not full turn-by-turn exhaustive review. Twelve metadata records retrieved; next targeted temporal neighborhood April 15–21, including SSH Into Your Cali Box, Car Project: Portable Brain Migration, Pico W2 Code Files Recreation and their distinct revisions. Complete date index for all archive metadata and durable per-source coverage ledger remain pending. No frozen P1 change or schema-compliant database ingestion in this pass.
