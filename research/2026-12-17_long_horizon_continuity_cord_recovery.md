@@ -1,0 +1,9 @@
+# Long-horizon conceptual continuity — recovered April 17 cord design
+
+December 17 pass. Private upstream Adroitech-Logic-Core/AdroitechLogic/GemChats/Dope Ass Cord Project Kickoff.html, Git blob 68f714f290633dbb5f8b4eb5f350b02384e963eb; metadata blob 8cabc047892adfb04b306d5d8673d2ef4c63ad44, source-added 2026-04-17T20:28:53.741532Z, revision date 21:35:57.227146Z. Three HTML copies share the same blob and are one source.
+
+Operator explicitly requests cross-device continuity after switching from mobile to computer, asks for image ingestion before evaluation, then develops a combined power/data cable from existing parts. During the same discussion the operator revises the immediate design: automatic Wi-Fi hotspot connection makes a power-only lead sufficient for the current use case; a combined cable would require a host supporting both power and data. Operator also requests exact connector and Pico kit identification and inventory persistence. This establishes design reasoning and revision, not a finished cable or validated electrical pinout.
+
+Additional source Huey Node_ AI Sales Tool.html blob d9795cd431408c25e7270457741b906eb6ef7c61, source-added May 16 2026 21:10:05.518732Z, explicitly identifies an owned thin client intended to host Huey as a demonstration of AI capabilities for prospective clients. This links infrastructure development to commercial intent before the December recovery. No sale or completed demonstration established by that statement.
+
+The December operator account emphasizes sustained conceptual continuity across months, capital purchases, interruption and resumed development. These historical records illustrate continuity across device changes, revision of implementation while preserving objective, inventory awareness and commercial intent. No clinical inference is made. Later evidence is not represented as part of frozen P1. Related December 17 recovery and surviving hardware records.
